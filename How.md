@@ -1,1 +1,0 @@
-Click on the Get Power BI Desktop and it should take you to the download URL where you can download an appropriate installation setup. Select the appropriate version of the setup based on the whether you are using a 32-bit or 64-bit machine / OS and download.Jul 28, 2017
